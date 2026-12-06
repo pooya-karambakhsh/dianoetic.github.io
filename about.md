@@ -1,7 +1,7 @@
 ---
 layout: default
 title: About Pooya Karambakhsh
-description: "About Pooya Karambakhsh, the political economist and data specialist behind Dianoetic, and the problems the consultancy takes on."
+description: "About Pooya Karambakhsh, a political economist and data specialist (PhD, University of Sydney), and the problems Dianoetic takes on."
 permalink: /about/
 ---
 
@@ -94,4 +94,22 @@ Program evaluation &nbsp;|&nbsp; Bibliometric analysis
 
 [LinkedIn](https://www.linkedin.com/in/pooya-karambakhsh)
 
+[Email](mailto:pooya@dianoetic.com.au)
+
 ---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Pooya Karambakhsh",
+  "url": "https://pooya-karambakhsh.github.io/",
+  "email": "pooya@dianoetic.com.au",
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Sydney" },
+  "founder": { "@type": "Organization", "name": "Dianoetic", "url": "https://www.dianoetic.com.au" },
+  "sameAs": [
+    "https://www.linkedin.com/in/pooya-karambakhsh",
+    "https://orcid.org/0000-0002-3500-3725"
+  ]
+}
+</script>

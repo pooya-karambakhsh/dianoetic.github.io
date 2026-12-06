@@ -1,13 +1,13 @@
 ---
 layout: default
 title: Research and data systems consultancy
-description: "Short, scoped research and data systems engagements for nonprofits and public institutions. Run by Pooya Karambakhsh."
+description: "Short, scoped research and data systems engagements for nonprofits and public institutions. Run by Pooya Karambakhsh, PhD in Political Economy."
 ---
 
 # Dianoetic  
 **Data · Research · Strategy**
 
-Dianoetic is a research and data consultancy run by Pooya Karambakhsh. It is new and part-time. I take on short, scoped projects in macroeconomic and policy research, and in data systems for nonprofits and public institutions.
+Dianoetic is a research and data consultancy run by Pooya Karambakhsh. PhD in Political Economy, University of Sydney (2024). It is new and part-time. I take on short, scoped projects in macroeconomic and policy research, and in data systems for nonprofits and public institutions.
 
 My experience is in resource-constrained environments, where a solution has to be practical before it is elegant.
 

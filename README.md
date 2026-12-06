@@ -1,34 +1,21 @@
----
-layout: page
-title: "Dianoetic"
-subtitle: "Data & Research Consultancy"
----
+# Dianoetic
 
-## Turning Data into Decisions
+Source code for [dianoetic.com.au](https://www.dianoetic.com.au), the website of Dianoetic, a research and data consultancy run by [Pooya Karambakhsh](https://pooya-karambakhsh.github.io).
 
-At Dianoetic, we help organisations transform complex information into clear, actionable insights.  
-With over a decade of cross‑disciplinary expertise in economics, data strategy, and systems design, we deliver solutions that are rigorous, human‑centred, and built to last.
+Dianoetic takes on short, scoped projects in macroeconomic and policy research, and in data systems for nonprofits and public institutions.
 
-### Our Services
-- **Economic Modelling & Forecasting** — Evidence‑based strategies for policy and investment.
-- **Data Architecture & Integration** — Clean, future‑proof systems that work with your workflows.
-- **Research & Analysis** — From design to delivery, tailored to your context.
+## About the site
 
-[Contact us](contact) to discuss your next project.
+- Built with Jekyll and hosted on GitHub Pages.
+- Pages: home, about, services, insights, contact.
+- Insights are stored in the `_insights` collection.
 
-# Dianoetic – Data & Research Consulting
+## Links
 
-This repository hosts the source code for [Dianoetic](https://www.dianoetic.com.au), a consultancy providing human‑centred data and research solutions for nonprofits, advocacy groups, and public institutions.
+- [Live site](https://www.dianoetic.com.au)
+- [LinkedIn company page](https://www.linkedin.com/company/dianoetic)
+- [Founder's site](https://pooya-karambakhsh.github.io)
 
-## About
-Dianoetic was founded by [Pooya Karambakhsh](https://pooya-karambakhsh.github.io), an economist, data strategist, and researcher with nearly two decades of interdisciplinary experience.
+## Licence
 
-## Live Site
-👉 [https://www.dianoetic.com.au](https://www.dianoetic.com.au)
-
-## Related Links
-- [LinkedIn Company Page](https://www.linkedin.com/company/dianoetic)
-- [Founder’s Professional Site](https://pooya-karambakhsh.github.io)
-
-## License
-Content © 2025 Dianoetic. Code licensed under MIT.
+Content © Dianoetic. Code licensed under MIT.
