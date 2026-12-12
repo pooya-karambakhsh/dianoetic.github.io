@@ -38,11 +38,11 @@ And that is how I came across this issue.
 
 What I did was to expand my search date range by a few years on either side. This ensured I captured early access documents that would otherwise sit outside the window. I then filtered the exports by the PY field, as my experience indicates PY is almost always filled and consistent with the official publication date.
 
-This issue, like author counts, shows why bibliometric workflows need transparent tools. That's the principle behind my project, [BiblioQ](/_insights/biblioq.md).
+This issue, like author counts, shows why bibliometric workflows need transparent tools. That's the principle behind my project, [BiblioQ](/insights/biblioq.md).
 
 ## About BiblioQ
 
-[BiblioQ](/_insights/biblioq.md) is my open-source project designed to make bibliometric workflows transparent, modular, and reproducible. By exposing parsing logic and metadata definitions, it helps researchers avoid hidden pitfalls in bibliometric analysis.
+[BiblioQ](/insights/biblioq.md) is my open-source project designed to make bibliometric workflows transparent, modular, and reproducible. By exposing parsing logic and metadata definitions, it helps researchers avoid hidden pitfalls in bibliometric analysis.
 
 *Note: First version of BiblioQ is now on [GitHub](https://github.com/pooya-karambakhsh/biblioq). Features are being added iteratively, and feedback from early users is welcome.*
 
