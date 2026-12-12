@@ -20,6 +20,7 @@ Macroeconomic and policy research, quantitative modelling, rapid analytical resp
 
 ### Data Systems
 Data infrastructure design, CRM implementation and integration, reporting and dashboard development, process automation, and data capacity building. For organisations whose data isn't working as well as it should, whether that's a systems problem, a governance problem, or a capacity problem.
+Tools include R, Python, SQL and git, in reproducible workflows.
 
 ---
 
