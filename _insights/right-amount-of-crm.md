@@ -1,12 +1,11 @@
 ---
-layout: default
+layout: insight
 title: "The Right Amount of CRM"
 description: "Most CRM decisions aren't really about capability. A small team needed a digital rolodex but was quoted for a fully custom build. Reconfiguring an existing platform down to size saved most of the cost, but stripping down a sophisticated system still leaves complexity buried underneath. Sometimes the more direct fix is building small from scratch, as an offline-first proof of concept shows."
 permalink: /insights/right-amount-of-crm
 thumbnail: /assets/img/right-amount-of-crm.jpg
 date: 2026-09-16
 ---
-# The Right Amount of CRM
 <br>
 <div style="text-align: center;">
   <img src="/assets/img/right-amount-of-crm.jpg" alt="the right amount of crm" style="max-width: 700px; width: 100%;">

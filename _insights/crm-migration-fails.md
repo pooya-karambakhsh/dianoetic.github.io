@@ -1,13 +1,11 @@
 ---
-layout: default
+layout: insight
 title: "Why CRM Migrations Fail (And What Works Instead)"
 description: "Most nonprofit CRM failures stem from broken processes and untrained staff, not bad technology. Rushing into expensive system replacements based on polished vendor pitches often leads to six-figure losses, operational chaos, and high staff turnover. True efficiency often comes from unglamorous governance—mapping workflows, upskilling teams, and exhausting your current system's capabilities before writing a massive check for a new platform."
 permalink: /insights/crm-migration-fails
 thumbnail: /assets/img/laptop-crm.jpg
 date: 2026-02-21
 ---
-# Stop Buying New Laptops: Why Your CRM Problem Isn't Technical
-
 > **Summary for Time-Poor Leaders**
 >
 > - **The pattern:** Organisations blame their system when the actual problems are inconsistent data standards, unclear processes, or staff who aren't trained or supported properly.

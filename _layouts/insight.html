@@ -1,0 +1,27 @@
+---
+---
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  {% include head.html %}
+</head>
+<body>
+  {% include header.html %}
+
+  <main class="site-content">
+    <article class="insight">
+      <h1>{{ page.title }}</h1>
+      <p class="post-date">
+        <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
+        {% if page.last_updated %}· Updated <time datetime="{{ page.last_updated | date_to_xmlschema }}">{{ page.last_updated | date: "%-d %B %Y" }}</time>{% endif %}
+      </p>
+      {{ content }}
+    </article>
+  </main>
+
+  {% include footer.html %}
+  <script src="{{ '/assets/js/nav-toggle.js' | relative_url }}"></script>
+</body>
+</html>

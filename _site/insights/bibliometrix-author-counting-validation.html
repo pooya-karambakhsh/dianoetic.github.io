@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 
-
 <head>
   <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -90,9 +89,13 @@
 
 
   <main class="site-content">
-    <h1 id="when-bibliometrix-author-counts-dont-add-up">When Bibliometrix Author Counts Don’t Add Up</h1>
-
-<p>Bibliometric tools promise quick insights, but their shortcuts can hide important details. When I checked the distribution of single- versus co-authored articles in a Web of Science dataset, the default output from Bibliometrix didn’t match reality. A simple delimiter count revealed the discrepancy — and a useful reminder about validation.</p>
+    <article class="insight">
+      <h1>When Bibliometrix Author Counts Don't Add Up</h1>
+      <p class="post-date">
+        <time datetime="2026-06-29T00:00:00+10:00">29 June 2026</time>
+        
+      </p>
+      <p>Bibliometric tools promise quick insights, but their shortcuts can hide important details. When I checked the distribution of single- versus co-authored articles in a Web of Science dataset, the default output from Bibliometrix didn’t match reality. A simple delimiter count revealed the discrepancy — and a useful reminder about validation.</p>
 
 <h2 id="the-problem">The problem</h2>
 
@@ -116,11 +119,13 @@
 
 <p>The most likely cause is that <code class="language-plaintext highlighter-rouge">biblioAnalysis()</code> handles certain author field formats, hidden characters, variant separators, metadata encoding differences, in a way that doesn’t generalise cleanly across all WoS exports. The parsing logic isn’t transparent, which makes it hard to diagnose without an independent check.</p>
 
-<h2 id="bibliopy">BiblioPy</h2>
+<h2 id="biblioq">BiblioQ</h2>
 
-<p>This is one of the problems BiblioPy is being designed to address. By keeping parsing logic explicit and modular, it makes discrepancies like this traceable and fixable, rather than something you only catch if you happen to validate against a second method.</p>
+<p>This is one of the problems <a href="https://github.com/pooya-karambakhsh/biblioq">BiblioQ</a> is being designed to address. By keeping parsing logic explicit and modular, it makes discrepancies like this traceable and fixable, rather than something you only catch if you happen to validate against a second method.</p>
 
+    </article>
   </main>
+
   <footer class="site-footer">
     <p>© 2026 Dianoetic — Data & Research Consultancy</p>
     <p>ABN: 50 181 762 769</p>

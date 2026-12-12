@@ -1,13 +1,11 @@
 ---
-layout: default
+layout: insight
 title: "When Bibliometrix Author Counts Don't Add Up"
 description: "Bibliometrix's `biblioAnalysis()` is a reliable workhorse, but its author count metrics can silently misfire on certain Web of Science exports. A semicolon count in R and a Power Query split both told a different story. Here's what the discrepancy reveals about parsing transparency, and why a second method should be routine."
 permalink: /insights/bibliometrix-author-counting-validation
 thumbnail: /assets/img/bibliometrixx_authors.jpg
 date: 2026-06-29
 ---
-
-# When Bibliometrix Author Counts Don't Add Up
 
 Bibliometric tools promise quick insights, but their shortcuts can hide important details. When I checked the distribution of single- versus co-authored articles in a Web of Science dataset, the default output from Bibliometrix didn't match reality. A simple delimiter count revealed the discrepancy — and a useful reminder about validation.
 
@@ -31,6 +29,6 @@ I implemented this in R first, then cross-checked in Power Query by splitting th
 
 The most likely cause is that `biblioAnalysis()` handles certain author field formats, hidden characters, variant separators, metadata encoding differences, in a way that doesn't generalise cleanly across all WoS exports. The parsing logic isn't transparent, which makes it hard to diagnose without an independent check.
 
-## BiblioPy
+## BiblioQ
 
-This is one of the problems BiblioPy is being designed to address. By keeping parsing logic explicit and modular, it makes discrepancies like this traceable and fixable, rather than something you only catch if you happen to validate against a second method.
+This is one of the problems [BiblioQ](https://github.com/pooya-karambakhsh/biblioq) is being designed to address. By keeping parsing logic explicit and modular, it makes discrepancies like this traceable and fixable, rather than something you only catch if you happen to validate against a second method.
